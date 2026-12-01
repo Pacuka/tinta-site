@@ -1,0 +1,87 @@
+{
+  "repo": {
+    "timestamp": 1796150108000
+  },
+  "packages": {
+    "hu.pacuka.tinta": {
+      "metadata": {
+        "lastUpdated": 1796150107000
+      },
+      "versions": {
+        "c84dbcc4d916fbbb568aa3b4597869024f931e90765df3b56555564fab245a8e": null,
+        "a231d0abb79df872eba86eb946f64ff7f8f19fa109ce74fb721b657d3f67254d": {
+          "added": 1796150106000,
+          "file": {
+            "name": "/tinta-1.8.1-arm64-v8a.apk",
+            "sha256": "a231d0abb79df872eba86eb946f64ff7f8f19fa109ce74fb721b657d3f67254d",
+            "size": 15025039
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "1.8.1",
+            "versionCode": 2015,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "aa48661e28555b22fad6fbfdb6c0c67968629bfa9f5cfd121d487e22137ff7aa"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.POST_PROMOTED_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM",
+                "maxSdkVersion": 33
+              },
+              {
+                "name": "hu.pacuka.tinta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeNet": {
+              "en-US": "Talks to the proprietary KRÉTA e-diary service.",
+              "hu-HU": "Az app a KRÉTA zárt, nem nyílt forrású szerverével kommunikál."
+            }
+          }
+        }
+      }
+    }
+  }
+}

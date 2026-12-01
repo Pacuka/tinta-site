@@ -6,12 +6,12 @@
         "size": 23088
       }
     },
-    "timestamp": 1796080114000
+    "timestamp": 1796150108000
   },
   "packages": {
     "hu.pacuka.tinta": {
       "metadata": {
-        "lastUpdated": 1796080112000,
+        "lastUpdated": 1796150107000,
         "screenshots": {
           "phone": {
             "en-US": [
@@ -59,19 +59,19 @@
       },
       "versions": {
         "a0f2f81c84718c92ca8d0f999558577a85b6c225861d341366506bbe7640e6fb": null,
-        "2a71ecb8b763c095eef4968ee201ab1c8b01d99c2d72a09d18fa436c6e2d74f8": {
-          "added": 1796080112000,
+        "a231d0abb79df872eba86eb946f64ff7f8f19fa109ce74fb721b657d3f67254d": {
+          "added": 1796150106000,
           "file": {
-            "name": "/tinta-1.8.0-arm64-v8a.apk",
-            "sha256": "2a71ecb8b763c095eef4968ee201ab1c8b01d99c2d72a09d18fa436c6e2d74f8",
-            "size": 14959623
+            "name": "/tinta-1.8.1-arm64-v8a.apk",
+            "sha256": "a231d0abb79df872eba86eb946f64ff7f8f19fa109ce74fb721b657d3f67254d",
+            "size": 15025039
           },
           "manifest": {
             "nativecode": [
               "arm64-v8a"
             ],
-            "versionName": "1.8.0",
-            "versionCode": 2014,
+            "versionName": "1.8.1",
+            "versionCode": 2015,
             "usesSdk": {
               "minSdkVersion": 24,
               "targetSdkVersion": 36
@@ -131,19 +131,19 @@
             }
           }
         },
-        "c84dbcc4d916fbbb568aa3b4597869024f931e90765df3b56555564fab245a8e": {
+        "2a71ecb8b763c095eef4968ee201ab1c8b01d99c2d72a09d18fa436c6e2d74f8": {
           "added": 1796080112000,
           "file": {
-            "name": "/tinta-1.8.0-armeabi-v7a.apk",
-            "sha256": "c84dbcc4d916fbbb568aa3b4597869024f931e90765df3b56555564fab245a8e",
-            "size": 14803387
+            "name": "/tinta-1.8.0-arm64-v8a.apk",
+            "sha256": "2a71ecb8b763c095eef4968ee201ab1c8b01d99c2d72a09d18fa436c6e2d74f8",
+            "size": 14959623
           },
           "manifest": {
             "nativecode": [
-              "armeabi-v7a"
+              "arm64-v8a"
             ],
             "versionName": "1.8.0",
-            "versionCode": 1014,
+            "versionCode": 2014,
             "usesSdk": {
               "minSdkVersion": 24,
               "targetSdkVersion": 36
