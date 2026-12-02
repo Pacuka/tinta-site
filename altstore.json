@@ -42,6 +42,15 @@
       ],
       "versions": [
         {
+          "version": "1.8.1",
+          "buildVersion": "15",
+          "date": "2026-12-01",
+          "localizedDescription": "Javítások\n• Lejárt belépés: ha a KRÉTA már nem fogadja el a belépésedet, a Tinta szól („Lejárt a belépésed: koppints ide”), és nem mutat csendben üres vagy régi adatokat. Koppintásra újra be tudsz lépni.\n• Újrabelépéskor megmaradnak a beállításaid: a becenév, a profilkép, az átnevezések és a célok nem vesznek el. Kikapcsolható: Profil → Fiókok → „Adataim megtartása újrabelépéskor”.\n• Ritkábban kell újra belépni (tesztelés alatt): ha a háttérfrissítés közben új belépési kulcsot kapott a Tinta, az app már azzal próbálkozik, és nem dob ki feleslegesen. Ez volt a kidobások egyik lehetséges oka; ha mégis előfordul, a Tinta szól, a beállításaid megmaradnak, és a Hiba bejelentése gombbal sokat segítesz kideríteni a többit.\n• iPhone: újra van telepítő (az 1.8.0-hoz a GitHub hibája miatt nem készült el).\nÚj\n• Karácsonyfa-ikon (Android): automatikus ikonnál dec. 1-6. Mikulás-sapka, dec. 7-26. karácsonyfa. Az ikonválasztóban is megtalálod.\nHibakereséshez\n• Hiba bejelentése: Beállítások → Névjegy. Megnyílik a megosztás menü, és e-mailben vagy üzenetben elküldheted, mi történt. A telefon típusa, a Tinta verziója és a belépési napló automatikusan bekerül.\n• A Tinta a telefonon feljegyzi, mikor frissült a belépés, és sikerült-e. A naplóban nincs se jelszó, se név, se kulcs, és csak akkor kerül el a telefonról, ha te elküldöd.",
+          "downloadURL": "https://github.com/Pacuka/tinta/releases/download/v1.8.1/Tinta.ipa",
+          "size": 14614358,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.7.1",
           "buildVersion": "13",
           "date": "2026-11-24",
