@@ -902,3 +902,97 @@ strong {
 
 /* Csak felolvasóknak és keresőknek látható szöveg */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---------- hero: GitHub gomb ---------- */
+.btn--ghost {
+  border: 1px solid var(--line);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.btn--ghost:hover {
+  border-color: var(--ink);
+}
+.btn .gh {
+  width: 18px;
+  height: 18px;
+}
+.hero-more {
+  margin-top: 6px;
+}
+
+/* ---------- eszközök ---------- */
+.devices {
+  display: grid;
+  gap: 48px;
+  margin-top: 40px;
+}
+.device {
+  display: grid;
+  gap: 22px;
+  align-content: start;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+.device h3 {
+  font-size: 21px;
+}
+.device-text p {
+  color: var(--muted);
+  margin-top: 8px;
+}
+.device-text p.platform-actions {
+  margin-top: 20px;
+}
+.device-text strong {
+  color: var(--text);
+}
+.device-shot {
+  margin: 0;
+}
+.device-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.device-shot figcaption {
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.device-shot--watch img {
+  width: min(220px, 60%);
+  border-radius: 50%;
+  background: #000;
+  border: 7px solid #24262c;
+}
+.device-shot--tablet img {
+  width: min(230px, 62%);
+}
+@media (min-width: 760px) {
+  .devices {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 56px;
+  }
+  .device--wide {
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    column-gap: 48px;
+    align-items: center;
+  }
+  .device:not(.device--wide) {
+    grid-template-columns: auto 1fr;
+    column-gap: 28px;
+    align-items: start;
+  }
+  .device-shot--watch img {
+    width: 170px;
+  }
+  .device-shot--tablet img {
+    width: 170px;
+  }
+}
+.download-more {
+  margin-top: 40px;
+  color: var(--muted);
+}
