@@ -42,6 +42,15 @@
       ],
       "versions": [
         {
+          "version": "1.8.2",
+          "buildVersion": "16",
+          "date": "2026-12-12",
+          "localizedDescription": "Értesítés minden gyerekről, folyamatos figyelés Androidon, változatosabb köszönések és pár javítás az elmúlt hetekből.\nKisebb javítások és csinosítások az elmúlt hetekből.\nJavítások\n• Órarend: napok rövidítése: a napfüleken a szerda és a csütörtök mostantól „Sze” és „Cs”, így nem lehet összekeverni őket.\n• Órarend: teljes képernyő: ha egy nap később kezdődik, a teljes képernyős nézetben már nem tűnik el az utolsó óra.\n• Üzenetek: diákként: ha az iskola a KRÉTÁban nem enged a diákoknak új üzenetet írni (csak a tanárok üzeneteire válaszolni), a Tinta ezt most érthetően kiírja. Eddig csak annyit jelzett, hogy nem sikerült betölteni a címzetteket.\n• Kezdőlap: dolgozatos dobozok: a „Számonkérések”, a „Következő dolgozat” és a visszaszámláló doboz mostantól a dolgozat napját nézi, nem azt, amikor beírták. Eddig ezért gyakran üresek maradtak.\nTöbb gyerek egy telefonon\nHa több fiókkal vagy belépve (például szülőként több gyerekkel), mostantól mindegyikről jön értesítés, nem csak arról, amelyik épp ki van választva.\n• Az értesítés elején ott a gyerek neve, például: „Bence · Új jegy: 5: Matematika”.\n• Ha rákoppintasz, a Tinta átvált arra a gyerekre, és megnyitja a jegyet, dolgozatot vagy üzenetet.\n• A háttérben kíméletesen kérdez: a kiválasztott gyerek mellett minden alkalommal csak egy másikat néz meg, felváltva, rövid szünettel. Három vagy több gyereknél így a többiekről kicsit később jön a hír.\nVáltozatosabb köszönések",
+          "downloadURL": "https://github.com/Pacuka/tinta/releases/download/v1.8.2/Tinta.ipa",
+          "size": 14654251,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.8.1",
           "buildVersion": "15",
           "date": "2026-12-01",
