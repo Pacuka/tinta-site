@@ -57,7 +57,9 @@
       <li><strong>Helyi adattárolás:</strong> az alkalmazás a legutóbb letöltött adatokat az eszközön tárolja. A fiók használatához szükséges hozzáférési adatokat az operációs rendszer titkosított tárolójában (Androidon Keystore, iPhone-on Keychain) tartja. A megnyitott csatolmányok az alkalmazás saját tárolójában maradnak, más alkalmazások számára nem hozzáférhetők. Androidon az alkalmazás letiltja az adatok felhőmentését; iPhone-on a letöltött adatok bekerülhetnek az iCloud-mentésbe.</li>
       <li><strong>Értesítések:</strong> az új bejegyzések ellenőrzése az eszközön, a háttérben történik, közvetlenül a KRÉTA szervereiről. A Tinta ehhez nem használ külső értesítési szolgáltatást vagy saját szervert.</li>
       <li><strong>Órarend-widget (Android):</strong> ha a felhasználó kiteszi a widgetet, az alkalmazás a következő órák adatait (tantárgy, terem, tanár, időpont, elmaradás vagy helyettesítés) a saját, más alkalmazások számára nem hozzáférhető tárolójában tartja, hogy a widget meg tudja jeleníteni őket. A kezdőképernyőn vagy a zárolási képernyőn elhelyezett widget tartalmát a telefon kijelzőjén mások is láthatják.</li>
-      <li><strong>Beküldött adatok:</strong> az alkalmazásból elküldött üzenetek, igazolások és fogadóóra-foglalások közvetlenül a KRÉTA rendszerébe, így az érintett oktatási intézményhez kerülnek.</li>
+      <li><strong>Órarend a telefon naptárában:</strong> ha a felhasználó bekapcsolja ezt a funkciót (alapból ki van kapcsolva), az alkalmazás a naptár-hozzáférés engedélyével egy külön „Tinta órarend” naptárba írja az órákat (tantárgy, terem, időpont, hányadik óra, tanár, helyettesítés). Androidon ez a naptár csak a telefonon jön létre, nem szinkronizálódik a Google-fiókkal. iPhone-on, ha az iCloud-naptár be van kapcsolva, a naptár az iCloudba kerül, így az Apple-fiókhoz tartozó többi eszközön is megjelenhet. A naptárt a telefonon más, naptár-hozzáféréssel rendelkező alkalmazások is olvashatják. A funkció kikapcsolásakor az alkalmazás törli ezt a naptárt; a többi naptárhoz nem nyúl.</li>
+      <li><strong>Jegyek mentése:</strong> a Beállításokban a felhasználó kérésére az alkalmazás egy táblázatfájlt készít a jegyekből, és a telefon megosztási menüjét nyitja meg. Hogy a fájl hová kerül (például egy felhőtárhelyre vagy üzenetbe), azt a felhasználó választja ki.</li>
+      <li><strong>Beküldött adatok:</strong> az alkalmazásból elküldött üzenetek, igazolások és fogadóóra-foglalások, a szülő által módosított e-mail-cím és telefonszám, a megerősítő levél kérése, valamint a jogosítványképzésre való jelentkezés szülői jóváhagyása közvetlenül a KRÉTA rendszerébe, így az érintett oktatási intézményhez kerülnek.</li>
     </ul>
 
     <h2>Az óra-app (Wear OS)</h2>
@@ -75,6 +77,7 @@
     <p>Az alábbi szolgáltatásokhoz történő kapcsolódás során a szolgáltatók megismerhetik a kapcsolat technikai adatait, például az IP-címet.</p>
     <ul>
       <li><strong>GitHub:</strong> az alkalmazás a GitHub szolgáltatását használja az új verziók ellenőrzésére és letöltésére. Ilyenkor a GitHub az IP-címet és a kérés technikai adatait látja. A „Hiba jelentése” funkció kiválasztásakor egy előre kitöltött hibajegy nyílik meg a GitHubon; annak tartalma beküldés előtt ellenőrizhető. A hibajegyek nyilvánosak, ezért azokban nem javasolt személyes vagy tanulmányi adatot megadni.</li>
+      <li><strong>Hírek:</strong> az 1.8.3-as verziótól az alkalmazás időnként letölt a GitHubról (raw.githubusercontent.com) egy rövid hírfájlt, hogy a Tintával kapcsolatos fontos tudnivalókat megjeleníthesse. A letöltés során az alkalmazás semmilyen adatot nem küld a felhasználóról; a GitHub csak a kapcsolat technikai adatait (például az IP-címet) látja.</li>
       <li><strong>Google Fonts:</strong> az alkalmazás csak akkor tölt le betűtípust a Google Fonts szolgáltatásából, ha a beállításokban a felhasználó másik betűtípust választ.</li>
     </ul>
 
@@ -90,7 +93,7 @@
     <h2>Kapcsolat</h2>
     <p>Kérdés vagy hibajelzés a <a href="https://github.com/Pacuka/tinta/issues">GitHubon</a> küldhető be. A hibajegyek nyilvánosak, ezért kérjük, ne szerepeljen bennük személyes vagy tanulmányi adat.</p>
 
-    <p class="small">Utoljára frissítve: 2026. november 21.</p>
+    <p class="small">Utoljára frissítve: 2026. december 14.</p>
   </article>
 </main>
 
