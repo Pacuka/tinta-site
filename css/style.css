@@ -960,6 +960,10 @@ strong {
   font-size: 14px;
   color: var(--muted);
 }
+.device-shot--browser img {
+  border: 1px solid var(--screen-edge);
+  border-radius: 14px;
+}
 .device-shot--watch img {
   width: min(220px, 60%);
   border-radius: 50%;
