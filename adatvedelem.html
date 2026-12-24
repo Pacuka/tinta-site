@@ -58,6 +58,7 @@
       <li><strong>Értesítések:</strong> az új bejegyzések ellenőrzése az eszközön, a háttérben történik, közvetlenül a KRÉTA szervereiről. A Tinta ehhez nem használ külső értesítési szolgáltatást vagy saját szervert.</li>
       <li><strong>Órarend-widget (Android):</strong> ha a felhasználó kiteszi a widgetet, az alkalmazás a következő órák adatait (tantárgy, terem, tanár, időpont, elmaradás vagy helyettesítés) a saját, más alkalmazások számára nem hozzáférhető tárolójában tartja, hogy a widget meg tudja jeleníteni őket. A kezdőképernyőn vagy a zárolási képernyőn elhelyezett widget tartalmát a telefon kijelzőjén mások is láthatják.</li>
       <li><strong>Órarend a telefon naptárában:</strong> ha a felhasználó bekapcsolja ezt a funkciót (alapból ki van kapcsolva), az alkalmazás a naptár-hozzáférés engedélyével egy külön „Tinta órarend” naptárba írja az órákat (tantárgy, terem, időpont, hányadik óra, tanár, helyettesítés). Androidon ez a naptár csak a telefonon jön létre, nem szinkronizálódik a Google-fiókkal. iPhone-on, ha az iCloud-naptár be van kapcsolva, a naptár az iCloudba kerül, így az Apple-fiókhoz tartozó többi eszközön is megjelenhet. A naptárt a telefonon más, naptár-hozzáféréssel rendelkező alkalmazások is olvashatják. A funkció kikapcsolásakor az alkalmazás törli ezt a naptárt; a többi naptárhoz nem nyúl.</li>
+      <li><strong>Beállítások mentése:</strong> az 1.9-es verziótól az alkalmazás automatikusan menti a beállításokat, hogy újratelepítés után vissza lehessen tölteni őket. A mentésben az alkalmazás beállításai, a megadott becenév és profilkép, valamint a saját testreszabások (például az átnevezett tantárgyak, tanárok és termek, az elrejtett órák) szerepelnek; jegy, jelszó és hozzáférési adat nem. A mentés az eszközön marad, a Tinta nem küldi el sehová: Androidon titkosított fájlként a Dokumentumok › Tinta mappába, iPhone-on a Keychainbe kerül. Az automatikus mentés alapból be van kapcsolva, és a Beállításokban bármikor kikapcsolható; ilyenkor az alkalmazás a mentést is törli. A felhasználó kérésére az alkalmazás fájlba is elmenti ugyanezeket az adatokat; hogy ez a fájl hová kerül, azt a felhasználó választja ki.</li>
       <li><strong>Jegyek mentése:</strong> a Beállításokban a felhasználó kérésére az alkalmazás egy táblázatfájlt készít a jegyekből, és a telefon megosztási menüjét nyitja meg. Hogy a fájl hová kerül (például egy felhőtárhelyre vagy üzenetbe), azt a felhasználó választja ki.</li>
       <li><strong>Beküldött adatok:</strong> az alkalmazásból elküldött üzenetek, igazolások és fogadóóra-foglalások, a szülő által módosított e-mail-cím és telefonszám, a megerősítő levél kérése, valamint a jogosítványképzésre való jelentkezés szülői jóváhagyása közvetlenül a KRÉTA rendszerébe, így az érintett oktatási intézményhez kerülnek.</li>
     </ul>
@@ -77,12 +78,13 @@
     <p>Az alábbi szolgáltatásokhoz történő kapcsolódás során a szolgáltatók megismerhetik a kapcsolat technikai adatait, például az IP-címet.</p>
     <ul>
       <li><strong>GitHub:</strong> az alkalmazás a GitHub szolgáltatását használja az új verziók ellenőrzésére és letöltésére. Ilyenkor a GitHub az IP-címet és a kérés technikai adatait látja. A „Hiba jelentése” funkció kiválasztásakor egy előre kitöltött hibajegy nyílik meg a GitHubon; annak tartalma beküldés előtt ellenőrizhető. A hibajegyek nyilvánosak, ezért azokban nem javasolt személyes vagy tanulmányi adatot megadni.</li>
-      <li><strong>Hírek:</strong> az 1.8.3-as verziótól az alkalmazás időnként letölt a GitHubról (raw.githubusercontent.com) egy rövid hírfájlt, hogy a Tintával kapcsolatos fontos tudnivalókat megjeleníthesse. A letöltés során az alkalmazás semmilyen adatot nem küld a felhasználóról; a GitHub csak a kapcsolat technikai adatait (például az IP-címet) látja.</li>
+      <li><strong>Hírek:</strong> az 1.9-es verziótól az alkalmazás időnként letölt a GitHubról (raw.githubusercontent.com) egy rövid hírfájlt, hogy a Tintával kapcsolatos fontos tudnivalókat megjeleníthesse. A letöltés során az alkalmazás semmilyen adatot nem küld a felhasználóról; a GitHub csak a kapcsolat technikai adatait (például az IP-címet) látja.</li>
       <li><strong>Google Fonts:</strong> az alkalmazás csak akkor tölt le betűtípust a Google Fonts szolgáltatásából, ha a beállításokban a felhasználó másik betűtípust választ.</li>
     </ul>
 
     <h2>Kijelentkezés és törlés</h2>
-    <p>Kijelentkezéskor az alkalmazás törli az eszközről az adott fiók hozzáférési adatait és a letöltött tanulmányi adatokat. Az alkalmazás eltávolításakor az eszközön tárolt összes adat törlődik.</p>
+    <p>Kijelentkezéskor az alkalmazás törli az eszközről az adott fiók hozzáférési adatait és a letöltött tanulmányi adatokat. Az alkalmazás eltávolításakor a letöltött tanulmányi adatok is törlődnek.</p>
+    <p>Az alkalmazás eltávolítása után is az eszközön marad a beállítások automatikus mentése, iPhone-on pedig a Keychainben a bejelentkezett fiókok adatai és hozzáférési adatai is, hogy újratelepítés után ne kelljen újra belépni. Aki ezeket is törölni szeretné, az eltávolítás előtt kapcsolja ki az automatikus mentést, és jelentkezzen ki minden fiókból. Androidon a mentés fájlja a Dokumentumok › Tinta mappából utólag is törölhető.</p>
     <p>Az órán tárolt adatok az óra leválasztásakor (az óra-app beállításaiban) és az óra-app eltávolításakor törlődnek. Ha a telefonon az utolsó fiókból is kijelentkezik, a Tinta szól az órának, hogy törölje az adatokat; ehhez az órának abban a pillanatban kapcsolódnia kell a telefonhoz. Ha az óra akkor nem érhető el, a legutóbb kapott adatokat mutatja tovább, amíg le nem választja, vagy el nem távolítja róla az alkalmazást.</p>
     <p>Mivel a Tinta fejlesztője a felhasználókról semmilyen adatot nem gyűjt és nem tárol, nincs olyan adat, amelyet kiadhatna, helyesbíthetne vagy törölhetne. A KRÉTA rendszerében tárolt adatokkal kapcsolatban az érintett oktatási intézményhez vagy a KRÉTA üzemeltetőjéhez, az Educational Development Informatikai Zrt.-hez lehet fordulni.</p>
 
@@ -91,9 +93,10 @@
     <p>A weboldalt a GitHub Pages szolgáltatja, és a Cloudflare hálózatán keresztül érhető el. Mindkét szolgáltató látja a látogatók IP-címét a kérések kiszolgálásához, és biztonsági célból naplózhatja azt. A naplókhoz a Tinta fejlesztője nem fér hozzá. További információ a <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> és a <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> adatvédelmi tájékoztatójában található.</p>
 
     <h2>Kapcsolat</h2>
-    <p>Kérdés vagy hibajelzés a <a href="https://github.com/Pacuka/tinta/issues">GitHubon</a> küldhető be. A hibajegyek nyilvánosak, ezért kérjük, ne szerepeljen bennük személyes vagy tanulmányi adat.</p>
+    <p>A Tintát magánszemélyként Pacuka készíti és adja közre. Adatvédelmi kérdésben ő az elérhető kapcsolattartó: <a href="mailto:hello@tintaapp.hu">hello@tintaapp.hu</a>.</p>
+    <p>Kérdés vagy hibajelzés a <a href="https://github.com/Pacuka/tinta/issues">GitHubon</a> is beküldhető. A hibajegyek nyilvánosak, ezért kérjük, ne szerepeljen bennük személyes vagy tanulmányi adat.</p>
 
-    <p class="small">Utoljára frissítve: 2026. december 14.</p>
+    <p class="small">Utoljára frissítve: 2026. december 24.</p>
   </article>
 </main>
 
