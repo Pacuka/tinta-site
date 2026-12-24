@@ -42,6 +42,15 @@
       ],
       "versions": [
         {
+          "version": "1.9.1",
+          "buildVersion": "2101",
+          "date": "2026-12-24",
+          "localizedDescription": "Gyors javítás az 1.9-hez.\nJavítás\n• Ritkábban kell újra belépni: előfordulhatott, hogy a Tinta magától kiléptetett egy fiókot, és újra be kellett jelentkezni. Ez akkor történt, ha a KRÉTA válasza a belépés megújításakor túl későn érkezett meg, például mert a telefon közben elaltatta az appot. A Tinta mostantól a későn érkező választ is elmenti.\nHa most épp ki vagy léptetve, frissítés után egyszer még be kell lépned. A tárolt adataid megmaradnak.\nAz 1.9 többi újdonsága: [Tinta 1.9](https://github.com/Pacuka/tinta/releases/tag/v1.9.0)\n---\nMelyik fájl kell? Telefonra és tabletre a `tinta-1.9.1-arm64-v8a.apk`, régebbi telefonra az `armeabi-v7a`. Órára kézzel a `tinta-wear-1.9.1.apk`, vagy a telefonról: Beállítások › Egyéb › WearOS › Óra-app frissítése. A számlap külön fájl: `tinta-szamlap-1.9.1.apk` (az 1.9.0 óta nem változott). iPhone-ra a `Tinta.ipa` kell.",
+          "downloadURL": "https://github.com/Pacuka/tinta/releases/download/v1.9.1/Tinta.ipa",
+          "size": 14988908,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.9.0",
           "buildVersion": "2100",
           "date": "2026-12-24",
@@ -75,15 +84,6 @@
           "localizedDescription": "Tinta 1.7.1: javítás iPhone-ra\nJavítás\n• iPhone-on az alsó menü már nem lebeg túl magasan, rendesen a képernyő alján ül.\nAndroidon nincs érdemi változás, onnan nem muszáj frissíteni.\nMelyik fájl kell? Telefonra a `tinta-1.7.1-arm64-v8a.apk`, régebbi telefonra az `armeabi-v7a`. Órára kézzel a `tinta-wear-1.7.1.apk`, vagy a telefonról: Beállítások → Egyéb → WearOS → Óra-app frissítése. iPhone-ra a `Tinta.ipa`.",
           "downloadURL": "https://github.com/Pacuka/tinta/releases/download/v1.7.1/Tinta.ipa",
           "size": 14257502,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.7.0",
-          "buildVersion": "12",
-          "date": "2026-11-21",
-          "localizedDescription": "Tinta 1.7.0: Üveg téma, órarend-widget\nÚj téma: Üveg\n• Áttetsző, homályos menük, ablakok és alsó lapok, a fő oldalak mögött színes háttérrel.\n• Androidon a telefon színeit veszi át (a háttérképből vagy a rendszertémából), iPhone-on a Tinta kékjét használja.\n• A Beállításokban a többi téma mellett választható (Kobalt, Fekete-sárga, Petrol, Üveg). iPhone-on új telepítésnél ez az alapértelmezett.\nÓrarend-widget (Android)\n• Kezdőképernyőre, és ahol a telefon engedi, a zárolási képernyőre is.\n• Három méret: a mostani vagy következő óra, mellé a rákövetkező, vagy az egész nap.\n• Visszaszámol az óra végéig vagy kezdetéig. Egy órára koppintva az az óra nyílik meg az órarendben.\n• Az app témájának színeit követi.\nJavítások\n• Az értesítések bezárt appnál is megjönnek (új jegy, számonkérés, hiányzás, üzenet, házi).\n• Értesítésre koppintva nemcsak a menüsáv, hanem az oldal is átvált.\n• Zárolási képernyőről indítva az app nem marad üres.\n• A házi, az üzenet, a feljegyzés és a többi szöveg újra kimásolható.\n• Ha a tanár módosított egy házit, a korábbi változata rendes szövegként jelenik meg, nem nyers HTML-ként.\nBiztonság\n• Az app már nem kér hozzáférést a tárhelyhez és a fájlokhoz.\n• Kikerült egy nem használt engedély (más appok fölé rajzolás).\nMelyik fájl kell? Telefonra a `tinta-1.7.0-arm64-v8a.apk`, régebbi telefonra az `armeabi-v7a`. Órára kézzel a `tinta-wear-1.7.0.apk`, vagy a telefonról: Beállítások → Egyéb → WearOS → Óra-app frissítése. iPhone-ra a `Tinta.ipa`.",
-          "downloadURL": "https://github.com/Pacuka/tinta/releases/download/v1.7.0/Tinta.ipa",
-          "size": 14246997,
           "minOSVersion": "15.0"
         }
       ],
