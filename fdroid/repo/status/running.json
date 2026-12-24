@@ -13,7 +13,7 @@
     "--pretty"
   ],
   "disabled": [],
-  "endTimestamp": 1797083512697,
+  "endTimestamp": 1798113308111,
   "failedBuilds": {},
   "jarsigner": "/usr/lib/jvm/java-27-jdk/bin/jarsigner",
   "keytool": "/usr/lib/jvm/java-27-jdk/bin/keytool",
@@ -27,17 +27,17 @@
     "hu.pacuka.tinta"
   ],
   "stages": {
-    "archive_old_apks archive": 1797083509023,
-    "delete_disabled_builds": 1797083508437,
-    "index.make archive": 1797083509024,
-    "index.make repo": 1797083510873,
-    "prepare_apps archive": 1797083509024,
-    "prepare_apps repo": 1797083510867,
-    "process_apks": 1797083508437,
-    "read_added_date_from_all_apks": 1797083509023,
-    "remove_apks": 1797083509022,
-    "scan_repo_files": 1797083509020
+    "archive_old_apks archive": 1798113302050,
+    "delete_disabled_builds": 1798113299229,
+    "index.make archive": 1798113302407,
+    "index.make repo": 1798113306088,
+    "prepare_apps archive": 1798113302054,
+    "prepare_apps repo": 1798113306079,
+    "process_apks": 1798113299231,
+    "read_added_date_from_all_apks": 1798113302047,
+    "remove_apks": 1798113301710,
+    "scan_repo_files": 1798113301095
   },
-  "startTimestamp": 1797079908000,
+  "startTimestamp": 1798109699000,
   "subcommand": "update"
 }
