@@ -42,6 +42,15 @@
       ],
       "versions": [
         {
+          "version": "1.9.0",
+          "buildVersion": "2100",
+          "date": "2026-12-24",
+          "localizedDescription": "Karácsonyi ajándék a Tintától 🎄\nEz az eddigi legnagyobb frissítésünk! Végre tableten is kényelmesen használható a Tinta, az üzenetekre már válaszolni is lehet, a jegyeknél pedig az osztály- és évfolyamátlagot is megnézheted. Rengeteg apróság került bele a tesztelők ötletei alapján is. Köszönjük a segítségeteket!\nTablet\n• Fekvő módban a menü bal oldalra kerül, a kezdőlap és a Jegyek oldal pedig két hasábban jelenik meg.\n• A többi oldalon egy külön sávban láthatod a legfontosabb információkat.\nÜzenetek\n• A kapott üzenetekre a Válasz gombbal közvetlenül visszaírhatsz. A címzettet és a tárgyat az alkalmazás automatikusan kitölti.\n• Diákfiókból is lehet válaszolni, amennyiben az iskola engedélyezi.\n• Törlés előtt a Tinta megerősítést kér, így nem kell aggódnod a véletlenül törölt üzenetek miatt.\nJegyek\n• Diákfiókkal minden tantárgynál megjelenik az osztály- és évfolyamátlag, akkor is, ha az iskola ezeket elrejtette a KRÉTA-ban.\n• A tantárgyak grafikonján hónapról hónapra követheted az osztályátlag alakulását is. Ha nincs hozzá adat, ez nem jelenik meg.\n• A félévi és év végi jegyek külön oldalt kaptak a Több menüben. Ezek akkor jelennek meg, amikor az iskola rögzíti őket.\n• Ha a tanárod nem a szokásos 0,5-től kerekít felfelé, a tantárgy oldalán saját magad is beállíthatod a kerekítési szabályt.",
+          "downloadURL": "https://github.com/Pacuka/tinta/releases/download/v1.9.0/Tinta.ipa",
+          "size": 14985647,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.8.2",
           "buildVersion": "16",
           "date": "2026-12-12",
@@ -81,6 +90,8 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
+          "NSCalendarsFullAccessUsageDescription": "A Tinta a saját „Tinta órarend” naptárába írja be az óráidat. A többi naptáradhoz nem nyúl.",
+          "NSCalendarsUsageDescription": "A Tinta a saját „Tinta órarend” naptárába írja be az óráidat. A többi naptáradhoz nem nyúl.",
           "NSCameraUsageDescription": "The app requires the camera access to set a custom profile picture.",
           "NSPhotoLibraryUsageDescription": "The app requires the photo library to set a custom profile picture."
         }
