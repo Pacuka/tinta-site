@@ -42,6 +42,15 @@
       ],
       "versions": [
         {
+          "version": "1.9.2",
+          "buildVersion": "2102",
+          "date": "2026-12-26",
+          "localizedDescription": "Kisebb frissítés néhány új beállítással és javítással.\nÚj\n• Kerekítés jegyenként: a Beállítások › Jegyek › Kerekítés oldalon beírhatod, hogy melyik jegy hányas átlagtól jár, például 5-ös 4,67-től. Az eltérő tantárgyakat is itt állíthatod be.\n• Értesítés a feljegyzésekről: szól, ha új tanári feljegyzésed érkezik, például dicséret vagy intő. A szövege nem jelenik meg az értesítésben. A Beállítások › Értesítések alatt kikapcsolhatod.\n• Piszkozatok: a félbehagyott üzenet szövege és címzettje az app bezárása után is megmarad, és a Piszkozat fülről folytathatod.\nJavítás\n• A hiányzási százalék a szünet utáni első hetekben is megjelenik.\n• Ha nem sikerül elküldeni egy üzenetet, a hibaüzenet a Küldés gomb fölött látszik.\nAz 1.9 újdonságai: [Tinta 1.9](https://github.com/Pacuka/tinta/releases/tag/v1.9.0)\n---\nMelyik fájl kell? Telefonra és tabletre a `tinta-1.9.2-arm64-v8a.apk`, régebbi telefonra az `armeabi-v7a`. Órára kézzel a `tinta-wear-1.9.2.apk`, vagy a telefonról: Beállítások › Egyéb › WearOS › Óra-app frissítése. A számlap külön fájl: `tinta-szamlap-1.9.2.apk` (az 1.9.0 óta nem változott). iPhone-ra a `Tinta.ipa` kell.",
+          "downloadURL": "https://github.com/Pacuka/tinta/releases/download/v1.9.2/Tinta.ipa",
+          "size": 15016941,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.9.1",
           "buildVersion": "2101",
           "date": "2026-12-24",
@@ -75,15 +84,6 @@
           "localizedDescription": "Javítások\n• Lejárt belépés: ha a KRÉTA már nem fogadja el a belépésedet, a Tinta szól („Lejárt a belépésed: koppints ide”), és nem mutat csendben üres vagy régi adatokat. Koppintásra újra be tudsz lépni.\n• Újrabelépéskor megmaradnak a beállításaid: a becenév, a profilkép, az átnevezések és a célok nem vesznek el. Kikapcsolható: Profil → Fiókok → „Adataim megtartása újrabelépéskor”.\n• Ritkábban kell újra belépni (tesztelés alatt): ha a háttérfrissítés közben új belépési kulcsot kapott a Tinta, az app már azzal próbálkozik, és nem dob ki feleslegesen. Ez volt a kidobások egyik lehetséges oka; ha mégis előfordul, a Tinta szól, a beállításaid megmaradnak, és a Hiba bejelentése gombbal sokat segítesz kideríteni a többit.\n• iPhone: újra van telepítő (az 1.8.0-hoz a GitHub hibája miatt nem készült el).\nÚj\n• Karácsonyfa-ikon (Android): automatikus ikonnál dec. 1-6. Mikulás-sapka, dec. 7-26. karácsonyfa. Az ikonválasztóban is megtalálod.\nHibakereséshez\n• Hiba bejelentése: Beállítások → Névjegy. Megnyílik a megosztás menü, és e-mailben vagy üzenetben elküldheted, mi történt. A telefon típusa, a Tinta verziója és a belépési napló automatikusan bekerül.\n• A Tinta a telefonon feljegyzi, mikor frissült a belépés, és sikerült-e. A naplóban nincs se jelszó, se név, se kulcs, és csak akkor kerül el a telefonról, ha te elküldöd.",
           "downloadURL": "https://github.com/Pacuka/tinta/releases/download/v1.8.1/Tinta.ipa",
           "size": 14614358,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.7.1",
-          "buildVersion": "13",
-          "date": "2026-11-24",
-          "localizedDescription": "Tinta 1.7.1: javítás iPhone-ra\nJavítás\n• iPhone-on az alsó menü már nem lebeg túl magasan, rendesen a képernyő alján ül.\nAndroidon nincs érdemi változás, onnan nem muszáj frissíteni.\nMelyik fájl kell? Telefonra a `tinta-1.7.1-arm64-v8a.apk`, régebbi telefonra az `armeabi-v7a`. Órára kézzel a `tinta-wear-1.7.1.apk`, vagy a telefonról: Beállítások → Egyéb → WearOS → Óra-app frissítése. iPhone-ra a `Tinta.ipa`.",
-          "downloadURL": "https://github.com/Pacuka/tinta/releases/download/v1.7.1/Tinta.ipa",
-          "size": 14257502,
           "minOSVersion": "15.0"
         }
       ],
