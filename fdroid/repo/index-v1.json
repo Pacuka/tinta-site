@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798133391000,
+    "timestamp": 1798314434000,
     "version": 20002,
     "name": "Tinta",
     "icon": "icon.png",
@@ -21,14 +21,14 @@
         "Education"
       ],
       "changelog": "https://github.com/Pacuka/tinta/releases",
-      "suggestedVersionCode": "4101",
+      "suggestedVersionCode": "4102",
       "issueTracker": "https://github.com/Pacuka/tinta/issues",
       "license": "AGPL-3.0-only",
       "sourceCode": "https://github.com/Pacuka/tinta",
       "webSite": "https://tinta.pacuka.hu/",
-      "added": 1795345496000,
+      "added": 1798133389000,
       "packageName": "hu.pacuka.tinta",
-      "lastUpdated": 1798133389000,
+      "lastUpdated": 1798314404000,
       "localized": {
         "en-US": {
           "description": "Tinta is an <b>unofficial</b>, open-source e-diary app for the Hungarian e-KR\u00c9TA school system, made by students for students and parents. It is based on Folio. The app is in Hungarian.\n\n<b>Features</b>\n\u2022 Grades, averages, statistics and a grade calculator\n\u2022 Timetable: cancelled lessons and substitutions are clearly marked\n\u2022 Homework with exact posting time, tests, absences, messages\n\u2022 Notifications for new grades, messages, homework and timetable changes. No push server, everything runs on your phone.\n\u2022 Login on the official KR\u00c9TA login page (Tinta never asks for your password)\n\u2022 Wear OS watch app: today's lessons and notifications on your wrist\n\u2022 Custom themes\n\n<b>Privacy</b>\nTinta collects no statistics and sends no crash reports. Your school data only travels between your phone and the KR\u00c9TA servers, over an encrypted connection.\n\n<b>Note</b>\nTinta is not affiliated with the developer or operator of e-KR\u00c9TA (eKR\u00c9TA Informatikai Zrt.). The name \"e-KR\u00c9TA\" belongs to its owner and is used here only to indicate compatibility.\n",
@@ -61,6 +61,85 @@
   ],
   "packages": {
     "hu.pacuka.tinta": [
+      {
+        "added": 1798314404000,
+        "apkName": "tinta-1.9.2-arm64-v8a.apk",
+        "hash": "0ae719008378c15b71f16b06b6688c94aab047195199fabce1d3933c0710e485",
+        "hashType": "sha256",
+        "minSdkVersion": 24,
+        "nativecode": [
+          "arm64-v8a"
+        ],
+        "packageName": "hu.pacuka.tinta",
+        "sig": "f993f818805ddfa22e70bf9f3ac8cf9a",
+        "signer": "aa48661e28555b22fad6fbfdb6c0c67968629bfa9f5cfd121d487e22137ff7aa",
+        "size": 15301187,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.READ_CALENDAR",
+            null
+          ],
+          [
+            "android.permission.WRITE_CALENDAR",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.USE_EXACT_ALARM",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.POST_PROMOTED_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.SCHEDULE_EXACT_ALARM",
+            33
+          ],
+          [
+            "hu.pacuka.tinta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 4102,
+        "versionName": "1.9.2"
+      },
       {
         "added": 1798133389000,
         "apkName": "tinta-1.9.1-arm64-v8a.apk",
@@ -141,18 +220,18 @@
         "versionName": "1.9.1"
       },
       {
-        "added": 1798113300000,
-        "apkName": "tinta-1.9.0-arm64-v8a.apk",
-        "hash": "a157f24fe24a56e6dee3b300c6d48cb21f1d06a41b765491f582b6f45766882e",
+        "added": 1798314404000,
+        "apkName": "tinta-1.9.2-armeabi-v7a.apk",
+        "hash": "c32d6e579a76f8eb44a26c5626235ec9db5fb34370abb707f474d73815a39c5d",
         "hashType": "sha256",
         "minSdkVersion": 24,
         "nativecode": [
-          "arm64-v8a"
+          "armeabi-v7a"
         ],
         "packageName": "hu.pacuka.tinta",
         "sig": "f993f818805ddfa22e70bf9f3ac8cf9a",
         "signer": "aa48661e28555b22fad6fbfdb6c0c67968629bfa9f5cfd121d487e22137ff7aa",
-        "size": 15280627,
+        "size": 15181943,
         "targetSdkVersion": 36,
         "uses-permission": [
           [
@@ -216,8 +295,8 @@
             null
           ]
         ],
-        "versionCode": 4100,
-        "versionName": "1.9.0"
+        "versionCode": 3102,
+        "versionName": "1.9.2"
       },
       {
         "added": 1798133389000,

@@ -1,16 +1,95 @@
 {
   "repo": {
-    "timestamp": 1798133391000
+    "timestamp": 1798314434000
   },
   "packages": {
     "hu.pacuka.tinta": {
       "metadata": {
-        "lastUpdated": 1798133389000
+        "added": 1798133389000,
+        "lastUpdated": 1798314404000
       },
       "versions": {
         "a231d0abb79df872eba86eb946f64ff7f8f19fa109ce74fb721b657d3f67254d": null,
         "2a71ecb8b763c095eef4968ee201ab1c8b01d99c2d72a09d18fa436c6e2d74f8": null,
         "a767df66609d0ce93cfae3e11b0c4927edbfbd1cd5c27f2db0fda43006fcbe2c": null,
+        "0ae719008378c15b71f16b06b6688c94aab047195199fabce1d3933c0710e485": {
+          "added": 1798314404000,
+          "file": {
+            "name": "/tinta-1.9.2-arm64-v8a.apk",
+            "sha256": "0ae719008378c15b71f16b06b6688c94aab047195199fabce1d3933c0710e485",
+            "size": 15301187
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "1.9.2",
+            "versionCode": 4102,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "aa48661e28555b22fad6fbfdb6c0c67968629bfa9f5cfd121d487e22137ff7aa"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.READ_CALENDAR"
+              },
+              {
+                "name": "android.permission.WRITE_CALENDAR"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.POST_PROMOTED_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM",
+                "maxSdkVersion": 33
+              },
+              {
+                "name": "hu.pacuka.tinta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeNet": {
+              "en-US": "Talks to the proprietary KRÉTA e-diary service.",
+              "hu-HU": "Az app a KRÉTA zárt, nem nyílt forrású szerverével kommunikál."
+            }
+          }
+        },
         "0f11be54e0f001198d47d6f893484b0f2ce6b961a11919d83346b226e7a11b1c": {
           "added": 1798133389000,
           "file": {
@@ -89,19 +168,19 @@
             }
           }
         },
-        "a157f24fe24a56e6dee3b300c6d48cb21f1d06a41b765491f582b6f45766882e": {
-          "added": 1798113300000,
+        "c32d6e579a76f8eb44a26c5626235ec9db5fb34370abb707f474d73815a39c5d": {
+          "added": 1798314404000,
           "file": {
-            "name": "/tinta-1.9.0-arm64-v8a.apk",
-            "sha256": "a157f24fe24a56e6dee3b300c6d48cb21f1d06a41b765491f582b6f45766882e",
-            "size": 15280627
+            "name": "/tinta-1.9.2-armeabi-v7a.apk",
+            "sha256": "c32d6e579a76f8eb44a26c5626235ec9db5fb34370abb707f474d73815a39c5d",
+            "size": 15181943
           },
           "manifest": {
             "nativecode": [
-              "arm64-v8a"
+              "armeabi-v7a"
             ],
-            "versionName": "1.9.0",
-            "versionCode": 4100,
+            "versionName": "1.9.2",
+            "versionCode": 3102,
             "usesSdk": {
               "minSdkVersion": 24,
               "targetSdkVersion": 36

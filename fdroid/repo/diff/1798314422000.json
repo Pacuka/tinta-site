@@ -1,0 +1,171 @@
+{
+  "repo": {
+    "timestamp": 1798314434000
+  },
+  "packages": {
+    "hu.pacuka.tinta": {
+      "metadata": {
+        "added": 1798133389000
+      },
+      "versions": {
+        "a157f24fe24a56e6dee3b300c6d48cb21f1d06a41b765491f582b6f45766882e": null,
+        "c32d6e579a76f8eb44a26c5626235ec9db5fb34370abb707f474d73815a39c5d": {
+          "added": 1798314404000,
+          "file": {
+            "name": "/tinta-1.9.2-armeabi-v7a.apk",
+            "sha256": "c32d6e579a76f8eb44a26c5626235ec9db5fb34370abb707f474d73815a39c5d",
+            "size": 15181943
+          },
+          "manifest": {
+            "nativecode": [
+              "armeabi-v7a"
+            ],
+            "versionName": "1.9.2",
+            "versionCode": 3102,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "aa48661e28555b22fad6fbfdb6c0c67968629bfa9f5cfd121d487e22137ff7aa"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.READ_CALENDAR"
+              },
+              {
+                "name": "android.permission.WRITE_CALENDAR"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.POST_PROMOTED_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM",
+                "maxSdkVersion": 33
+              },
+              {
+                "name": "hu.pacuka.tinta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeNet": {
+              "en-US": "Talks to the proprietary KRÉTA e-diary service.",
+              "hu-HU": "Az app a KRÉTA zárt, nem nyílt forrású szerverével kommunikál."
+            }
+          }
+        },
+        "84a3142e186014607ae4fa5cb5d85cca6bb59e07655a805bd01d2878dcc6dd77": {
+          "added": 1798133389000,
+          "file": {
+            "name": "/tinta-1.9.1-armeabi-v7a.apk",
+            "sha256": "84a3142e186014607ae4fa5cb5d85cca6bb59e07655a805bd01d2878dcc6dd77",
+            "size": 15163611
+          },
+          "manifest": {
+            "nativecode": [
+              "armeabi-v7a"
+            ],
+            "versionName": "1.9.1",
+            "versionCode": 3101,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "aa48661e28555b22fad6fbfdb6c0c67968629bfa9f5cfd121d487e22137ff7aa"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.READ_CALENDAR"
+              },
+              {
+                "name": "android.permission.WRITE_CALENDAR"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.POST_PROMOTED_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM",
+                "maxSdkVersion": 33
+              },
+              {
+                "name": "hu.pacuka.tinta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeNet": {
+              "en-US": "Talks to the proprietary KRÉTA e-diary service.",
+              "hu-HU": "Az app a KRÉTA zárt, nem nyílt forrású szerverével kommunikál."
+            }
+          }
+        }
+      }
+    }
+  }
+}
